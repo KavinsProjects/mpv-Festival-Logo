@@ -17,7 +17,7 @@ local festivals = {
   {"09-30", "10-08", "navratri.png"},      -- Navratri
   {"10-09", "10-10", "dussehra.png"},      -- Dussehra
   {"10-27", "10-31", "diwali.png"},        -- Diwali
-  {"12-10", "12-29", "christmas.png"},     -- 12-10 for testing; use 12-20 later
+  {"12-10", "12-20", "christmas.png"},     -- 12-10 for testing; use 12-20 later
 }
 
 local function today_image()
