@@ -6,6 +6,12 @@ A small Lua script for [mpv](https://mpv.io) (Windows) that shows a festival log
 - **Playing a video:** nothing is drawn over the video.
 - Outside festival dates, mpv behaves normally.
 
+<img width="710" height="691" alt="Pongal logo" src="https://github.com/user-attachments/assets/7878f4b3-77db-4aee-87f4-cf6c9ad9e81e" />
+
+<img width="832" height="555" alt="Christmas logo" src="https://github.com/user-attachments/assets/65dedd12-fc7d-43e9-a080-0ace97179667" />
+
+
+
 ## Festivals included (2027 dates)
 
 | Festival | Dates | Image file |
