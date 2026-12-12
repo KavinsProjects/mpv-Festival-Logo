@@ -6,7 +6,6 @@ A small Lua script for [mpv](https://mpv.io) (Windows) that shows a festival log
 - **Playing a video:** nothing is drawn over the video.
 - Outside festival dates, mpv behaves normally.
 
-
 ## Festivals included (2027 dates)
 
 | Festival | Dates | Image file |
@@ -37,7 +36,10 @@ A festival without an image file is simply skipped, so you can add images over t
 %APPDATA%\mpv\
 ├── mpv.conf
 ├── scripts\
-│   └── festival.lua
+│   ├── festival.lua
+│   └── modernz.lua          (if you use ModernZ)
+├── script-opts\
+│   └── modernz.conf
 └── festivals\
     ├── pongal.png
     ├── diwali.png
@@ -51,15 +53,32 @@ A festival without an image file is simply skipped, so you can add images over t
 1. Open `C:\Users\<your-name>\AppData\Roaming\mpv\` (create folders if missing).
 2. Put `festival.lua` in `scripts\`.
 3. Put your PNG files in `festivals\`.
-4. Add these lines to `mpv.conf` so the idle window stays open and transparent areas show a solid black background instead of a checkerboard:
-   ```
-   idle=yes
-   force-window=yes
-   background=color
-   background-color="#000000"
-   ```
-   (Older mpv builds use `alpha=blend` instead of `background`. Newer `gpu-next` builds removed it.)
-5. Close mpv completely and reopen it with no file.
+4. Copy `mpv.conf` to the `mpv` folder. If you already have one, merge the lines below into it.
+5. If you use ModernZ, copy `modernz.conf` into `script-opts\` (the folder name is `script-opts`, with a hyphen and no space).
+6. Close mpv completely and reopen it with no file.
+
+## Config files
+
+**mpv.conf**
+```
+osc=no
+border=no
+idle=yes
+force-window=yes
+background=color
+background-color="#000000"
+```
+- `osc=no` and `border=no` are for ModernZ.
+- `idle=yes` and `force-window=yes` keep the window open with no file.
+- `background=color` shows black behind transparent PNGs. Older mpv builds use `alpha=blend` instead (newer `gpu-next` builds removed it).
+
+**script-opts\modernz.conf**
+```
+idlescreen=yes
+greenandgrumpy=yes
+```
+- `idlescreen=yes` shows ModernZ's normal mpv logo when no festival matches today.
+- `greenandgrumpy=yes` turns off ModernZ's own December Santa hat so it doesn't clash with the Christmas image. Set it to `no` to keep it.
 
 ## Update dates
 
@@ -95,5 +114,4 @@ Temporarily widen a date range to include today, then restore it.
 ## Notes
 
 - Use PNGs with a real transparent background (run AI-generated images through a background remover).
-- Landscape images fit the opening screen best.
-- Dates sourced from 2027 Indian holiday calendars. Eid depends on moon sighting.
+- Dates sourced from 2027 Indian holiday calendars.
