@@ -17,7 +17,7 @@ local festivals = {
   {"09-30", "10-08", "navratri.png"},      -- Navratri
   {"10-09", "10-10", "dussehra.png"},      -- Dussehra
   {"10-27", "10-31", "diwali.png"},        -- Diwali
-  {"12-10", "12-26", "christmas.png"},     -- 12-10 for testing; use 12-20 later
+  {"12-10", "12-29", "christmas.png"},     -- 12-10 for testing; use 12-20 later
 }
 
 local function today_image()
@@ -30,7 +30,7 @@ end
 -- Hint text on the opening screen
 local hint = mp.create_osd_overlay("ass-events")
 hint.res_x, hint.res_y = 1280, 720
-hint.data = "{\\an2\\pos(640,650)\\fs32\\bord2\\1c&HFFFFFF&\\3c&H000000&}Drop files or URLs here to"
+hint.data = "{\\an2\\pos(640,650)\\fs32\\bord2\\1c&HFFFFFF&\\3c&H000000&}Drop files or URLs to play here"
 
 local loading_idle = false
 
