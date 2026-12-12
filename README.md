@@ -111,6 +111,12 @@ Temporarily widen a date range to include today, then restore it.
 - **`Error parsing option`:** mpv option names are lowercase (`osc=no`, not `OSC=no`).
 - **ModernZ users:** the Christmas hat in ModernZ's own idle logo is separate from this script.
 
+<img width="560" height="627" alt="image" src="https://github.com/user-attachments/assets/1b682969-1dcc-46f7-90a5-e2975f64d325" />
+<img width="596" height="481" alt="image" src="https://github.com/user-attachments/assets/a108dc3f-1f14-4cc6-8f03-2aee255a2e25" />
+<img width="830" height="557" alt="chrimmaspng" src="https://github.com/user-attachments/assets/6bf6ffad-3c41-4e80-82ac-8b1f1c58cf9e" />
+
+
+
 ## Notes
 
 - Use PNGs with a real transparent background (run AI-generated images through a background remover).
