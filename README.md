@@ -1,8 +1,6 @@
 # mpv Festival Logo
 
 
-<img width="260" height="330" alt="image" src="https://github.com/user-attachments/assets/1b682969-1dcc-46f7-90a5-e2975f64d325" />
-
 A small Lua script for [mpv](https://mpv.io) (Windows) that shows a festival logo on the opening screen, based on today's date.
 
 - **Opening screen (no file loaded):** today's festival logo shows centered, with the text "Drop files or URLs here to play".
